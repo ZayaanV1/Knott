@@ -22,9 +22,11 @@ offered under the MIT and Apache 2.0 licences.
 
 ## Fonts
 
-Used under the SIL Open Font License: Archivo, Atkinson Hyperlegible, Bricolage
-Grotesque, Doto, Fraunces, Geist, Geist Mono, IBM Plex Mono, JetBrains Mono,
-Poppins, Public Sans, Schibsted Grotesk and Zen Kaku Gothic New.
+Used under the SIL Open Font License: Aleo, Archivo, Atkinson Hyperlegible,
+Bricolage Grotesque, Doto, Fraunces, Geist, Geist Mono, IBM Plex Mono, JetBrains
+Mono, Kodchasan, National Park, Public Sans, Solway and Zen Kaku Gothic New.
+
+Knott Lettering and Knott Text are Knott's own and are not licensed.
 
 ## Names
 
